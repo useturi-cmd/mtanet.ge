@@ -112,6 +112,10 @@ input,select,textarea{font:16px/1.4 inherit;font-family:inherit;padding:12px;bor
 footer{background:var(--field);color:var(--fieldink)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;font-size:15px}
 footer a{text-decoration:none;opacity:.85}
+.legal{display:flex;flex-direction:column;gap:6px}
+.legal b{margin-bottom:2px}
+footer .legal a{padding:2px 0}
+footer a:hover{opacity:1;text-decoration:underline}
 .hero>.txt,.stats>.wrap,footer>.wrap{position:relative;z-index:1}
 .hero::before,.stats::before,footer::before{content:"";position:absolute;inset:-24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke-width='3'%3E %3Cpath d='M40 10 L52 22 L58 22 L58 28 L70 40 L58 52 L58 58 L52 58 L40 70 L28 58 L22 58 L22 52 L10 40 L22 28 L22 22 L28 22Z' stroke='%23c4271c'/%3E %3Cpath d='M40 24 L56 40 L40 56 L24 40Z' stroke='%2313200f'/%3E%3C/g%3E %3Cpath d='M37 32h6v5h5v6h-5v5h-6v-5h-5v-6h5z' fill='%23c4271c'/%3E %3Cg fill='%2313200f'%3E%3Cpath d='M0 -3h3v3h3v3h-3v3h-3v-3h-3v-3h3zM80 -3h3v3h3v3h-3v3h-3v-3h-3v-3h3zM0 77h3v3h3v3h-3v3h-3v-3h-3v-3h3zM80 77h3v3h3v3h-3v3h-3v-3h-3v-3h3z'/%3E%3C/g%3E %3Cg fill='%23c4271c'%3E%3Ccircle cx='40' cy='3' r='2'/%3E%3Ccircle cx='40' cy='77' r='2'/%3E%3Ccircle cx='3' cy='40' r='2'/%3E%3Ccircle cx='77' cy='40' r='2'/%3E%3C/g%3E%3C/svg%3E") repeat;background-size:88px;opacity:.2;filter:blur(.4px);pointer-events:none}
 .stats::before,footer::before{opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke-width='3'%3E %3Cpath d='M40 10 L52 22 L58 22 L58 28 L70 40 L58 52 L58 58 L52 58 L40 70 L28 58 L22 58 L22 52 L10 40 L22 28 L22 22 L28 22Z' stroke='%23e0483c'/%3E %3Cpath d='M40 24 L56 40 L40 56 L24 40Z' stroke='%23f0f5ee'/%3E%3C/g%3E %3Cpath d='M37 32h6v5h5v6h-5v5h-6v-5h-5v-6h5z' fill='%23e0483c'/%3E %3Cg fill='%23f0f5ee'%3E%3Cpath d='M0 -3h3v3h3v3h-3v3h-3v-3h-3v-3h3zM80 -3h3v3h3v3h-3v3h-3v-3h-3v-3h3zM0 77h3v3h3v3h-3v3h-3v-3h-3v-3h3zM80 77h3v3h3v3h-3v3h-3v-3h-3v-3h3z'/%3E%3C/g%3E %3Cg fill='%23e0483c'%3E%3Ccircle cx='40' cy='3' r='2'/%3E%3Ccircle cx='40' cy='77' r='2'/%3E%3Ccircle cx='3' cy='40' r='2'/%3E%3Ccircle cx='77' cy='40' r='2'/%3E%3C/g%3E%3C/svg%3E");}
@@ -244,7 +248,13 @@ footer a{text-decoration:none;opacity:.85}
 
 <footer class="band"><div class="wrap">
   <div><b><span lang="ka">მთის სათემო ქსელი</span><span lang="en">Mountain Community Network</span></b><br><span lang="ka">არაკომერციული სათემო ინტერნეტ-ქსელი · ფშავ-ხევსურეთი</span><span lang="en">Non-profit community internet network · Pshav-Khevsureti</span></div>
-  <div><a href="#about"><span lang="ka">ჩვენ შესახებ</span><span lang="en">About</span></a> · <a href="#plans"><span lang="ka">ტარიფები</span><span lang="en">Plans</span></a> · <a href="#contact"><span lang="ka">კონტაქტი</span><span lang="en">Contact</span></a></div>
+  <div class="legal" id="docs"><b><span lang="ka">სამართლებრივი</span><span lang="en">Legal documents</span></b>
+    <a href="docs/contract.pdf" target="_blank" rel="noopener"><span lang="ka">აბონენტის ხელშეკრულება</span><span lang="en">Subscriber agreement</span></a>
+    <a href="docs/terms.pdf" target="_blank" rel="noopener"><span lang="ka">სტანდარტული პირობები</span><span lang="en">Standard terms</span></a>
+    <a href="docs/complaints.pdf" target="_blank" rel="noopener"><span lang="ka">საჩივრების განხილვის დებულება</span><span lang="en">Complaints procedure</span></a>
+    <a href="docs/ethics.pdf" target="_blank" rel="noopener"><span lang="ka">აბონენტის ეთიკის კოდექსი</span><span lang="en">Subscriber code of ethics</span></a>
+  </div>
+  <div class="legal"><b><span lang="ka">ნავიგაცია</span><span lang="en">Navigation</span></b><a href="#about"><span lang="ka">ჩვენ შესახებ</span><span lang="en">About</span></a><a href="#plans"><span lang="ka">ტარიფები</span><span lang="en">Plans</span></a><a href="#contact"><span lang="ka">კონტაქტი</span><span lang="en">Contact</span></a></div>
   <div>© <span id="yr"></span> · mtanet.ge</div>
 </div></footer>
 
